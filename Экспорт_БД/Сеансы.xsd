@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:od="urn:schemas-microsoft-com:officedata">
+<xsd:element name="dataroot">
+<xsd:complexType>
+<xsd:sequence>
+<xsd:element ref="Сеансы" minOccurs="0" maxOccurs="unbounded"/>
+</xsd:sequence>
+<xsd:attribute name="generated" type="xsd:dateTime"/>
+</xsd:complexType>
+</xsd:element>
+<xsd:element name="Сеансы">
+<xsd:annotation>
+<xsd:appinfo>
+<od:index index-name="PrimaryKey" index-key="Код_x0020_сеанса " primary="yes" unique="yes" clustered="no" order="asc"/>
+<od:index index-name="Клиенты_Сеансы" index-key="Код_x0020_клиента " primary="no" unique="no" clustered="no" order="asc"/>
+<od:index index-name="Компьютеры_Сеансы" index-key="Код_x0020_компьютера " primary="no" unique="no" clustered="no" order="asc"/>
+<od:index index-name="Тарифы_Сеансы" index-key="Код_x0020_тарифа " primary="no" unique="no" clustered="no" order="asc"/>
+<od:tableProperty name="Orientation" type="2" value="0"/>
+<od:tableProperty name="OrderByOn" type="1" value="0"/>
+<od:tableProperty name="NameMap" type="11" value="CswOVQAAAABJH8O8GluwQJBV89Pk0IUeAAAAAKuclJV+ouZAAAAAAAAAAAAhBDUE
+MAQ9BEEESwQAAAAAAABQqHQUWyTGR4GEMDAi/gT7BwAAAEkfw7waW7BAkFXz0+TQ
+hR4aBD4ENAQgAEEENQQwBD0EQQQwBAAAAAAAAFzGdBYiG59PqFftVPyqBdwAAAAA
+Kfy2Jo+i5kAAAAAAAAAAABoEOwQ4BDUEPQRCBEsEAAAAAAAALnuyY5L8vk29E/PY
+iYstHwcAAABcxnQWIhufT6hX7VT8qgXcGgQ+BDQEIAA6BDsEOAQ1BD0EQgQwBAAA
+AAAAAPVgdtSfakdIuT4/DT1PSbkHAAAAXMZ0FiIbn0+oV+1U/KoF3CQEGAQeBAAA
+AAAAAKZ7FlwCCd9Dp6BEC9qcjqQHAAAASR/DvBpbsECQVfPT5NCFHhoEPgQ0BCAA
+OgQ7BDgENQQ9BEIEMAQAAAAAAAD2yIRyYSIRS6PvGnablPjUAAAAAHgdcNCQouZA
+AAAAAAAAAAAaBD4EPAQ/BEwETgRCBDUEQARLBAAAAAAAAFmi/lScbKVIu0qoMRht
+9owHAAAA9siEcmEiEUuj7xp2m5T41BoEPgQ0BCAAOgQ+BDwEPwRMBE4EQgQ1BEAE
+MAQAAAAAAADJAF8hoxvDTYxmPrboRmY9BwAAAPbIhHJhIhFLo+8adpuU+NQXBDAE
+OwQAAAAAAABL4Gml2k11TLi4WWJlg4e0BwAAAEkfw7waW7BAkFXz0+TQhR4aBD4E
+NAQgADoEPgQ8BD8ETAROBEIENQRABDAEAAAAAAAA++Gn/s47dUmnDUvdW7mNBgAA
+AAD1n3DQkKLmQAAAAAAAAAAAIgQwBEAEOAREBEsEAAAAAAAA3IGawhwZqE6GTIxB
+d97TAAcAAAD74af+zjt1SacNS91buY0GGgQ+BDQEIABCBDAEQAQ4BEQEMAQAAAAA
+AAChoXlRpgD4QaCsYzfUTSr2BwAAAPvhp/7OO3VJpw1L3Vu5jQYdBDAENwQyBDAE
+PQQ4BDUEAAAAAAAAQvdc3E4UqUGQx7Q8tIkYfAcAAABJH8O8GluwQJBV89Pk0IUe
+GgQ+BDQEIABCBDAEQAQ4BEQEMAQAAAAAAABTMadTG7HqT4QLw87d3Ul9BwAAAEkf
+w7waW7BAkFXz0+TQhR4UBDAEQgQwBAAAAAAAAGMeezikJQ1IhB2hzh2lrDEHAAAA
+SR/DvBpbsECQVfPT5NCFHicEMARBBD4EMgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+DAAAAAUAAAAAAAAAAAAAAAAAAAAAAA==
+"/>
+<od:tableProperty name="DefaultView" type="2" value="2"/>
+<od:tableProperty name="GUID" type="9" value="SR/DvBpbsECQVfPT5NCFHg==
+"/>
+<od:tableProperty name="DisplayViewsOnSharePointSite" type="2" value="1"/>
+<od:tableProperty name="TotalsRow" type="1" value="0"/>
+<od:tableProperty name="FilterOnLoad" type="1" value="0"/>
+<od:tableProperty name="OrderByOnLoad" type="1" value="1"/>
+<od:tableProperty name="HideNewField" type="1" value="0"/>
+<od:tableProperty name="BackTint" type="6" value="100"/>
+<od:tableProperty name="BackShade" type="6" value="100"/>
+<od:tableProperty name="ThemeFontIndex" type="4" value="-1"/>
+<od:tableProperty name="AlternateBackThemeColorIndex" type="4" value="-1"/>
+<od:tableProperty name="AlternateBackTint" type="6" value="100"/>
+<od:tableProperty name="AlternateBackShade" type="6" value="100"/>
+<od:tableProperty name="ReadOnlyWhenDisconnected" type="1" value="0"/>
+<od:tableProperty name="DatasheetGridlinesThemeColorIndex" type="4" value="-1"/>
+<od:tableProperty name="DatasheetForeThemeColorIndex" type="4" value="-1"/>
+<od:tableProperty name="PublishToWeb" type="2" value="1"/>
+</xsd:appinfo>
+</xsd:annotation>
+<xsd:complexType>
+<xsd:sequence>
+<xsd:element name="Код_x0020_сеанса" minOccurs="1" od:jetType="autonumber" od:sqlSType="int" od:autoUnique="yes" od:nonNullable="yes" type="xsd:int">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="1"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="UKh0FFskxkeBhDAwIv4E+w==
+"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="Код_x0020_клиента" minOccurs="1" od:jetType="longinteger" od:sqlSType="int" od:nonNullable="yes" type="xsd:int">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="Required" type="1" value="1"/>
+<od:fieldProperty name="DisplayControl" type="3" value="111"/>
+<od:fieldProperty name="RowSourceType" type="10" value="Table/Query"/>
+<od:fieldProperty name="RowSource" type="10" value="SELECT [Код клиента], [ФИО] FROM [Клиенты]"/>
+<od:fieldProperty name="BoundColumn" type="3" value="1"/>
+<od:fieldProperty name="ColumnCount" type="3" value="2"/>
+<od:fieldProperty name="ColumnWidths" type="10" value="0;2500"/>
+<od:fieldProperty name="LimitToList" type="1" value="1"/>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="0"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AllowValueListEdits" type="1" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="ShowOnlyRowSourceValues" type="1" value="0"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="pnsWXAIJ30OnoEQL2pyOpA==
+"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="Код_x0020_компьютера" minOccurs="1" od:jetType="longinteger" od:sqlSType="int" od:nonNullable="yes" type="xsd:int">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="Required" type="1" value="1"/>
+<od:fieldProperty name="DisplayControl" type="3" value="111"/>
+<od:fieldProperty name="RowSourceType" type="10" value="Table/Query"/>
+<od:fieldProperty name="RowSource" type="10" value="SELECT [Код компьютера], [Код компьютера] &amp; &apos; - &apos; &amp; [Зал] FROM [Компьютеры]"/>
+<od:fieldProperty name="BoundColumn" type="3" value="1"/>
+<od:fieldProperty name="ColumnCount" type="3" value="2"/>
+<od:fieldProperty name="ColumnWidths" type="10" value="0;2500"/>
+<od:fieldProperty name="LimitToList" type="1" value="1"/>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="0"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AllowValueListEdits" type="1" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="ShowOnlyRowSourceValues" type="1" value="0"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="S+BppdpNdUy4uFliZYOHtA==
+"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="Код_x0020_тарифа" minOccurs="1" od:jetType="longinteger" od:sqlSType="int" od:nonNullable="yes" type="xsd:int">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="Required" type="1" value="1"/>
+<od:fieldProperty name="DisplayControl" type="3" value="111"/>
+<od:fieldProperty name="RowSourceType" type="10" value="Table/Query"/>
+<od:fieldProperty name="RowSource" type="10" value="SELECT [Код тарифа], [Название] FROM [Тарифы]"/>
+<od:fieldProperty name="BoundColumn" type="3" value="1"/>
+<od:fieldProperty name="ColumnCount" type="3" value="2"/>
+<od:fieldProperty name="ColumnWidths" type="10" value="0;2500"/>
+<od:fieldProperty name="LimitToList" type="1" value="1"/>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="0"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AllowValueListEdits" type="1" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="ShowOnlyRowSourceValues" type="1" value="0"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="Qvdc3E4UqUGQx7Q8tIkYfA==
+"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="Дата" minOccurs="1" od:jetType="datetime" od:sqlSType="datetime" od:nonNullable="yes" type="xsd:dateTime">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="Required" type="1" value="1"/>
+<od:fieldProperty name="DefaultValue" type="12" value="=Date()"/>
+<od:fieldProperty name="Format" type="10" value="Short Date"/>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="0"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="UzGnUxux6k+EC8PO3d1JfQ==
+"/>
+<od:fieldProperty name="InputMask" type="10" value="00/00/0000;0;_"/>
+<od:fieldProperty name="ValidationRule" type="12" value="&lt;=Date()"/>
+<od:fieldProperty name="ValidationText" type="10" value="Дата не может быть в будущем"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+<xsd:element name="Часов" minOccurs="1" od:jetType="integer" od:sqlSType="smallint" od:nonNullable="yes" type="xsd:short">
+<xsd:annotation>
+<xsd:appinfo>
+<od:fieldProperty name="Required" type="1" value="1"/>
+<od:fieldProperty name="DefaultValue" type="12" value="1"/>
+<od:fieldProperty name="ColumnWidth" type="3" value="-1"/>
+<od:fieldProperty name="ColumnOrder" type="3" value="0"/>
+<od:fieldProperty name="ColumnHidden" type="1" value="0"/>
+<od:fieldProperty name="TextAlign" type="2" value="0"/>
+<od:fieldProperty name="AggregateType" type="4" value="-1"/>
+<od:fieldProperty name="CurrencyLCID" type="4" value="0"/>
+<od:fieldProperty name="GUID" type="9" value="Yx57OKQlDUiEHaHOHaWsMQ==
+"/>
+<od:fieldProperty name="ValidationRule" type="12" value="Between 1 And 12"/>
+<od:fieldProperty name="ValidationText" type="10" value="Сеанс может длиться от 1 до 12 часов"/>
+</xsd:appinfo>
+</xsd:annotation>
+</xsd:element>
+</xsd:sequence>
+</xsd:complexType>
+</xsd:element>
+</xsd:schema>
